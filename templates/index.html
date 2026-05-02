@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <title>Product Comparison</title>
+</head>
+<body>
+    <header>
+        <h1>Product Comparison</h1>
+        <nav>
+            <a href="/">Home</a>
+            <a href="{{ url_for('about') }}" class="active">About Us</a>
+            <a href="{{ url_for('contact') }}" class="active">Contact Us</a>
+            
+        </nav>
+    </header>
+    <main>
+        <form action="/compare" method="post">
+            <input type="text" name="query" placeholder="Enter product name" required>
+            <button type="submit">Compare</button>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2024 Product Comparison</p>
+    </footer>
+</body>
+</html>

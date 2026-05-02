@@ -1,0 +1,62 @@
+{
+  "amazon": [
+      {
+          "stack_list": [
+              {
+                  "content": [
+                      ["document", {"class": "", "style": ""}, 0],
+                      ["html", {"class": ["a-no-js"], "style": ""}, 0],
+                      ["body", {"class": ["s-aui_72554-c", "a-aui_csa_templates_buildin_ww_exp_337518-t1"], "style": ""}, 0],
+                      ["div", {"class": "", "style": ""}, 1],
+                      ["div", {"class": ["s-desktop-width-max"], "style": ""}, 0],
+                      ["div", {"class": ["s-main-slot", "s-result-list", "s-search-results"], "style": ""}, 1],
+                      ["div", {"class": ["s-result-item", "sg-col-4-of-12"], "style": ""}, 0],
+                      ["span", {"class": ["rush-component", "s-latency-cf-section"], "style": ""}, 1],
+                      ["img", {"class": ["s-image"], "style": ""}],
+                      ["a", {"class": ["a-link-normal", "s-no-outline"], "style": ""}],
+                      ["span", {"class": ["a-price-whole"], "style": ""}],
+                      ["span", {"class": ["a-size-base", "a-color-base"], "style": ""}]
+                  ],
+                  "wanted_attr": "src",
+                  "is_full_url": true,
+                  "is_non_rec_text": null,
+                  "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo4MDM0MjI4MzIyNTIwODA1OjE3MzM0Njc2MzM6c3BfYXRmOjMwMDQwNTcwNTg1NzkzMjo6MDo6&url=%2FDell-Inspiron-Generation-i3-1215U-Processor%2Fdp%2FB0CWLKKR58%2Fref%3Dsr_1_1_sspa%3Fcrid%3D2RDVW7YHGJTKD%26dib%3DeyJ2IjoiMSJ9.c68TudWAHmGdXpyY3PitW4P47qV3GUGfcLBGD0Dt895AQQm6Cv6EhGKQ1V4e7p5OyuBBdqrr_fAoc40LnB9ROwoFXWoD_J9pk1ulXn6pKn93_d8sUx1sqN58THqesqA3HHdExpAfFV1QzWOC9DYmxhwxAoNcZEOWriF0NO-D9ywcl1nyTpb_YjTmnuofv6t9ktRtfRxXEjAqKyBnIwgM74fhO41ZmlinO4bpo7TwSwQ.kLZNvoKfuCOPE9RVvMOz4rGMJd5Gg7SEUXHWSAhg7IM%26dib_tag%3Dse%26keywords%3DDell%2BInspiron%2B3520%2BIntel%2BCore%2Bi3%2B12th%2BGen%26nsdOptOutParam%3Dtrue%26qid%3D1733467633%26sprefix%3Ddell%2Binspiron%2B3520%2Bintel%2Bcore%2Bi3%2B12th%2Bgen%252Caps%252C212%26sr%3D8-1-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1",
+                  "hash": "a4b5f5ed9aab9c9f2341ecab2f231ad5864f2b9bc22be5c6e0ccdb560b4f56fd",
+                  "stack_id": "rule_usb5",
+                  "alias": "ImageUrl"
+              },
+              {
+                  "content": [
+                      ["span", {"class": ["rush-component"], "style": ""}],
+                      ["a", {"class": ["a-link-normal", "s-no-outline"], "style": ""}],
+                      ["span", {"class": ["a-price"], "style": ""}]
+                  ],
+                  "wanted_attr": null,
+                  "is_full_url": null,
+                  "is_non_rec_text": null,
+                  "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo4MDM0MjI4MzIyNTIwODA1OjE3MzM0Njc2MzM6c3BfYXRmOjMwMDQwNTcwNTg1NzkzMjo6MDo6&url=%2FDell-Inspiron-Generation-i3-1215U-Processor%2Fdp%2FB0CWLKKR58%2Fref%3Dsr_1_1_sspa%3Fcrid%3D2RDVW7YHGJTKD%26dib%3DeyJ2IjoiMSJ9.c68TudWAHmGdXpyY3PitW4P47qV3GUGfcLBGD0Dt895AQQm6Cv6EhGKQ1V4e7p5OyuBBdqrr_fAoc40LnB9ROwoFXWoD_J9pk1ulXn6pKn93_d8sUx1sqN58THqesqA3HHdExpAfFV1QzWOC9DYmxhwxAoNcZEOWriF0NO-D9ywcl1nyTpb_YjTmnuofv6t9ktRtfRxXEjAqKyBnIwgM74fhO41ZmlinO4bpo7TwSwQ.kLZNvoKfuCOPE9RVvMOz4rGMJd5Gg7SEUXHWSAhg7IM%26dib_tag%3Dse%26keywords%3DDell%2BInspiron%2B3520%2BIntel%2BCore%2Bi3%2B12th%2BGen%26nsdOptOutParam%3Dtrue%26qid%3D1733467633%26sprefix%3Ddell%2Binspiron%2B3520%2Bintel%2Bcore%2Bi3%2B12th%2Bgen%252Caps%252C212%26sr%3D8-1-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D18",
+                  "hash": "5c2d5ac445c3d42d74f6e53a3bcba4fa2ea1b8db65d0e4c1c4a3b66c5c7c7c9a",
+                  "stack_id": "rule_8gec",
+                  "alias": "Title"
+              },
+              {
+                  "content": [
+                      ["span", {"class": ["_30jeq3", "_16Jk6d"], "style": ""}]
+                  ],
+                  "wanted_attr": null,
+                  "is_full_url": null,
+                  "is_non_rec_text": null,
+                  "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo4MDM0MjI4MzIyNTIwODA1OjE3MzM0Njc2MzM6c3BfYXRmOjMwMDQwNTcwNTg1NzkzMjo6MDo6&url=%2FDell-Inspiron-Generation-i3-1215U-Processor%2Fdp%2FB0CWLKKR58%2Fref%3Dsr_1_1_sspa%3Fcrid%3D2RDVW7YHGJTKD%26dib%3DeyJ2IjoiMSJ9.c68TudWAHmGdXpyY3PitW4P47qV3GUGfcLBGD0Dt895AQQm6Cv6EhGKQ1V4e7p5OyuBBdqrr_fAoc40LnB9ROwoFXWoD_J9pk1ulXn6pKn93_d8sUx1sqN58THqesqA3HHdExpAfFV1QzWOC9DYmxhwxAoNcZEOWriF0NO-D9ywcl1nyTpb_YjTmnuofv6t9ktRtfRxXEjAqKyBnIwgM74fhO41ZmlinO4bpo7TwSwQ.kLZNvoKfuCOPE9RVvMOz4rGMJd5Gg7SEUXHWSAhg7IM%26dib_tag%3Dse%26keywords%3DDell%2BInspiron%2B3520%2BIntel%2BCore%2Bi3%2B12th%2BGen%26nsdOptOutParam%3Dtrue%26qid%3D1733467633%26sprefix%3Ddell%2Binspiron%2B3520%2Bintel%2Bcore%2Bi3%2B12th%2Bgen%252Caps%252C212%26sr%3D8-1-spons%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1",
+                  "hash": "a7f7f7bd91292ec34a51041be4b81a56073d61b9a712ed92cfa0a92f4ec47297",
+                  "stack_id": "rule_price",
+                  "alias": "Price"
+              }
+          ],
+          "ImageUrl": "https://m.media-amazon.com/images/I/71c5yZ-WuaL._SX679_.jpg",
+          "Title": "Dell Inspiron 3520",
+          "Price": "₹45,000",
+          "URL": "https://www.amazon.in/Dell-Inspiron-Generation-i3-1215U-Processor/dp/B0CWLKKR58/ref=sr_1_1_sspa?crid=2RDVW7YHGJTKD&dib=eyJ2IjoiMSJ9.c68TudWAHmGdXpyY3PitW4P47qV3GUGfcLBGD0Dt895AQQm6Cv6EhGKQ1V4e7p5OyuBBdqrr_fAoc40LnB9ROwoFXWoD_J9pk1ulXn6pKn93_d8sUx1sqN58THqesqA3HHdExpAfFV1QzWOC9DYmxhwxAoNcZEOWriF0NO-D9ywcl1nyTpb_YjTmnuofv6t9ktRtfRxXEjAqKyBnIwgM74fhO41ZmlinO4bpo7TwSwQ.kLZNvoKfuCOPE9RVvMOz4rGMJd5Gg7SEUXHWSAhg7IM&dib_tag=se&keywords=Dell+Inspiron+3520+Intel+Core+i3+12th+Gen&nsdOptOutParam=true&qid=1733467633&sprefix=dell+inspiron+3520+intel+core+i3+12th+gen%2Caps%2C212&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1"
+      }
+      
+  ]
+}

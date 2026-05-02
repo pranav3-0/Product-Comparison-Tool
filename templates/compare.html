@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <title>Comparison Results</title>
+</head>
+<body>
+    
+    <h2>Amazon Products</h2>
+    {% if amazon_data %}
+        <ul>
+        {% for product in amazon_data %}
+            <li>
+                <img src="{{ product.ImageUrl }}" alt="{{ product.Title }}" width="100">
+                <h3>{{ product.Title }}</h3>
+                <p>Price: {{ product.Price }}</p>
+                <a href="{{ product.URL }}" target="_blank">View on Amazon</a>
+            </li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>No Amazon products found.</p>
+    {% endif %}
+    
+    <h2>Flipkart Products</h2>
+    {% if flipkart_data %}
+        <ul>
+        {% for product in flipkart_data %}
+            <li>
+                <img src="{{ product.ImageUrl }}" alt="{{ product.Title }}" width="100">
+                <h3>{{ product.Title }}</h3>
+                <p>Price: {{ product.Price }}</p>
+                <a href="{{ product.URL }}" target="_blank">View on Flipkart</a>
+            </li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>No Flipkart products found.</p>
+    {% endif %}
+    
+    <p>© 2024 Product Comparison</p>
+    
+</body>
+</html>

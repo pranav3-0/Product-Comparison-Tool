@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/about.css') }}">
+    <title>About Us</title>
+</head>
+<body>
+    <header>
+        <h1>About Us</h1>
+        <nav>
+            <a href="/">Home</a>
+            <a href="{{ url_for('about') }}" class="active">About Us</a>
+            <a href="{{ url_for('contact') }}" class="active">Contact Us</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Our Mission</h2>
+            <p>We aim to simplify the decision-making process for consumers by offering comprehensive product comparisons and reliable insights.</p>
+        </section>
+        <section>
+            <h2>What We Do</h2>
+            <p>Our platform provides side-by-side product comparisons, detailed reviews, and up-to-date information on a wide range of categories.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Product Comparison</p>
+    </footer>
+</body>
+</html>

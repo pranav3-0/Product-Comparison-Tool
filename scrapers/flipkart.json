@@ -1,0 +1,67 @@
+{
+    "flipkart": [
+        {
+            "stack_list": [
+                {
+                    "content": [
+                        ["document", {"class": "", "style": ""}, 0],
+                        ["html", {"class": ["a-no-js"], "style": ""}, 0],
+                        ["body", {"class": ["s-aui_72554-c", "a-aui_csa_templates_buildin_ww_exp_337518-t1"], "style": ""}, 0],
+                        ["div", {"class": "", "style": ""}, 1],
+                        ["div", {"class": ["s-desktop-width-max"], "style": ""}, 0],
+                        ["div", {"class": ["s-main-slot", "s-result-list", "s-search-results"], "style": ""}, 1],
+                        ["div", {"class": ["s-result-item", "sg-col-4-of-12"], "style": ""}, 0],
+                        ["span", {"class": ["rush-component", "s-latency-cf-section"], "style": ""}, 1],
+                        ["img", {"class": ["s-image"], "style": ""}],
+                        ["a", {"class": ["a-link-normal", "s-no-outline"], "style": ""}],
+                        ["span", {"class": ["a-price-whole"], "style": ""}],
+                        ["span", {"class": ["a-size-base", "a-color-base"], "style": ""}]
+                    ],
+                    "wanted_attr": "src",
+                    "is_full_url": true,
+                    "is_non_rec_text": null,
+                    "url": "https://www.flipkart.com/dell-inspiron-3520-intel-core-i3-12th-gen-1215u-8-gb-512-gb-ssd-windows-11-home-new-15-laptop-thin-light/p/itm108ece6bfe39a?pid=COMGJ75HJGFDJ6JN",
+                    "hash": "a4b5f5ed9aab9c9f2341ecab2f231ad5864f2b9bc22be5c6e0ccdb560b4f56fd",
+                    "stack_id": "rule_usb5",
+                    "alias": "ImageUrl"
+                },
+                {
+                    "content": [
+                        ["span", {"class": ["rush-component"], "style": ""}],
+                        ["a", {"class": ["a-link-normal", "s-no-outline"], "style": ""}],
+                        ["span", {"class": ["a-price"], "style": ""}]
+                    ],
+                    "wanted_attr": null,
+                    "is_full_url": null,
+                    "is_non_rec_text": null,
+                    "url": "https://www.flipkart.com/dell-inspiron-3520-intel-core-i3-12th-gen-1215u-8-gb-512-gb-ssd-windows-11-home-new-15-laptop-thin-light/p/itm108ece6bfe39a?pid=COMGJ75HJGFDJ6JN",
+                    "hash": "5c2d5ac445c3d42d74f6e53a3bcba4fa2ea1b8db65d0e4c1c4a3b66c5c7c7c9a",
+                    "stack_id": "rule_8gec",
+                    "alias": "Title"
+                },
+                {
+                    "content": [
+                        ["span", {"class": ["_30jeq3", "_16Jk6d"], "style": ""}]
+                    ],
+                    "wanted_attr": null,
+                    "is_full_url": null,
+                    "is_non_rec_text": null,
+                    "url": "https://www.flipkart.com/dell-inspiron-3520-intel-core-i3-12th-gen-1215u-8-gb-512-gb-ssd-windows-11-home-new-15-laptop-thin-light/p/itm108ece6bfe39a?pid=COMGJ75HJGFDJ6JN",
+                    "hash": "a7f7f7bd91292ec34a51041be4b81a56073d61b9a712ed92cfa0a92f4ec47297",
+                    "stack_id": "rule_price",
+                    "alias": "Price"
+                }
+            ],
+            "ImageUrl": "https://link-to-image.jpg",
+            "Title": "Dell Inspiron 3520",
+            "Price": "₹45,000",
+            "URL": "https://www.flipkart.com/dell-inspiron-3520-intel-core-i3-12th-gen-1215u-8-gb-512-gb-ssd-windows-11-home-new-15-laptop-thin-light/p/itm108ece6bfe39a?pid=COMGJ75HJGFDJ6JN"
+        },
+        {
+            "ImageUrl": "https://link-to-image2.jpg",
+            "Title": "Lenovo IdeaPad 3",
+            "Price": "₹38,999",
+            "URL": "https://www.flipkart.com/.../B08VJH13JH"
+        }
+    ]
+}
